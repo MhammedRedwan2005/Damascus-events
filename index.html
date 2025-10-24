@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-ar="فعاليات دمشق" data-en="Damascus Events">فعاليات دمشق</title>
+
+    <!-- خطوط وأيقونات -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <style>
+      /* شعار  */
+      #siteLogo { width:36px; height:36px; object-fit:cover; border-radius:6px; margin-inline-end:10px; }
+      body { font-family: 'Cairo', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .force-dark { background:#071022; color:#e6eef8; }
+    </style>
+  </head>
+
+  <body class="d-flex flex-column min-vh-100 bg-body">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img id="siteLogo" src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg" alt="شعار" />
+          <span id="brandName" class="fw-bold" data-ar="فعاليات دمشق" data-en="Damascus Events">فعاليات دمشق</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="القائمة">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item"><a id="navHome" class="nav-link active" data-i18n="home" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a id="navEvents" class="nav-link" data-i18n="events" href="events.html">الفعاليات</a></li>
+            <li class="nav-item"><a id="navDetails" class="nav-link" data-i18n="details" href="event.html">تفاصيل الفعالية</a></li>
+            <li class="nav-item"><a id="navAbout" class="nav-link" data-i18n="about" href="about.html">عن الدليل</a></li>
+            <li class="nav-item"><a id="navContact" class="nav-link" data-i18n="contact" href="contact.html">اتصل بنا</a></li>
+          </ul>
+
+          <form class="d-flex me-3" role="search" onsubmit="return false;">
+            <input id="searchInput" class="form-control me-2" type="search" placeholder="ابحث..." aria-label="بحث" />
+            <button id="searchBtn" class="btn btn-outline-primary" type="button" data-ar="بحث" data-en="Search">بحث</button>
+          </form>
+
+          <!-- أعلام للغة -->
+          <div class="d-flex align-items-center gap-2 me-2">
+            <button id="flagEn" class="btn btn-sm p-1" title="English" aria-label="English">
+              <img src="https://flagcdn.com/w20/gb.png" alt="EN" style="width:28px;height:18px;">
+            </button>
+            <button id="flagAr" class="btn btn-sm p-1" title="العربية" aria-label="العربية">
+              <img src="https://flagcdn.com/w20/sy.png" alt="AR" style="width:28px;height:18px;" onerror="this.src='https://via.placeholder.com/20x14.png?text=SY'">
+            </button>
+          </div>
+
+          <button id="darkModeBtn" class="btn btn-outline-primary" aria-label="تبديل الوضع" title="الوضع الداكن">
+            <i class="bi bi-moon-fill"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main content -->
+    <main class="flex-grow-1">
+      <section class="container py-5 text-center">
+        <h1 id="mainTitle" data-ar="مرحباً بكم في الدليل الرسمي لفعاليات مدينة دمشق!" data-en="Hello, world!" class="mb-4">مرحباً بكم في الدليل الرسمي لفعاليات مدينة دمشق!</h1>
+        <p id="mainLead" data-ar="أسماء المشاركين" data-en="Team members">أسماء المشاركين</p>
+
+        <div class="d-flex flex-column mx-auto">
+          <div class="d-flex gap-5 justify-content-center">
+            <p>rahaf_243207</p>
+            <p>raghad_235142</p>
+          </div>
+          <div class="d-flex gap-3 justify-content-center">
+            <p>rawad_187107</p>
+            <p>Mohammed_286308</p>
+          </div>
+          <div class="d-flex gap-3 justify-content-center">
+            <p>amany_190573</p>
+          </div>
+        </div>
+
+        <div id="carouselExampleAutoplaying" class="carousel slide mt-4" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://i.ytimg.com/vi/LZjinPAww9w/hq720.jpg" class="d-block w-100" alt="صورة 1" />
+            </div>
+            <div class="carousel-item">
+              <img src="https://yallasyrianews.com/frontapiv1/storage/img-proxy-v2.php?news_id=43694&size=large&quality=85&format=auto" class="d-block w-100" alt="صورة 2" />
+            </div>
+            <div class="carousel-item">
+              <img src="https://sadaalfayhaanews.sy/wp-content/uploads/2024/03/%D9%A2%D9%A0%D9%A2%D9%A4%D9%A0%D9%A3%D9%A0%D9%A7_%D9%A1%D9%A8%D9%A0%D9%A7%D9%A0%D9%A3-780x470.jpg" class="d-block w-100" alt="صورة 3" />
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden" data-ar="السابق" data-en="Previous">السابق</span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden" data-ar="التالي" data-en="Next">التالي</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-body-tertiary border-top py-4 mt-auto text-center">
+      <div class="container">
+        <p id="footerText" class="mb-1" data-ar="© ٢٠٢٥ فعاليات دمشق. جميع الحقوق محفوظة." data-en="© 2025 Damascus Events. All rights reserved.">© ٢٠٢٥ فعاليات دمشق. جميع الحقوق محفوظة.</p>
+        <p class="mb-0">
+          <strong data-ar="اتصل بنا:" data-en="Contact:">اتصل بنا:</strong>
+          <a href="tel:+123456789" class="text-decoration-none">+١٢٣ ٤٥٦ ٧٨٩</a> |
+          <a href="mailto:info@example.com" class="text-decoration-none">info@example.com</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+
+    <script>
+      (function(){
+        let lang = localStorage.getItem('lang') || 'ar';
+        const flagEn = document.getElementById('flagEn');
+        const flagAr = document.getElementById('flagAr');
+        const darkBtn = document.getElementById('darkModeBtn');
+        const brandName = document.getElementById('brandName');
+
+        const map = {
+          home: { ar: 'الرئيسية', en: 'Home' },
+          events: { ar: 'الفعاليات', en: 'Events' },
+          details: { ar: 'تفاصيل الفعالية', en: 'Event details' },
+          about: { ar: 'عن الدليل', en: 'About' },
+          contact: { ar: 'اتصل بنا', en: 'Contact' }
+        };
+
+        function applyLang(l){
+          lang = l;
+          localStorage.setItem('lang', lang);
+          const isAr = lang === 'ar';
+
+          document.documentElement.lang = isAr ? 'ar' : 'en';
+          document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+
+          document.querySelectorAll('[data-i18n]').forEach(el=>{
+            const key = el.getAttribute('data-i18n');
+            if (map[key]) el.textContent = isAr ? map[key].ar : map[key].en;
+          });
+
+          const searchBtn = document.getElementById('searchBtn');
+          if (searchBtn) searchBtn.textContent = isAr ? (searchBtn.getAttribute('data-ar') || 'بحث') : (searchBtn.getAttribute('data-en') || 'Search');
+
+          const searchInput = document.getElementById('searchInput');
+          if (searchInput) searchInput.placeholder = isAr ? 'ابحث...' : 'Search...';
+
+          const mainTitle = document.getElementById('mainTitle');
+          if (mainTitle) mainTitle.textContent = isAr ? (mainTitle.getAttribute('data-ar') || mainTitle.textContent) : (mainTitle.getAttribute('data-en') || mainTitle.textContent);
+
+          const mainLead = document.getElementById('mainLead');
+          if (mainLead) mainLead.textContent = isAr ? (mainLead.getAttribute('data-ar') || mainLead.textContent) : (mainLead.getAttribute('data-en') || mainLead.textContent);
+
+          document.querySelectorAll('.visually-hidden').forEach(el=>{
+            const ar = el.getAttribute('data-ar');
+            const en = el.getAttribute('data-en');
+            if (isAr && ar) el.textContent = ar;
+            if (!isAr && en) el.textContent = en;
+          });
+
+          const ft = document.getElementById('footerText');
+          if (ft) ft.textContent = isAr ? (ft.getAttribute('data-ar') || ft.textContent) : (ft.getAttribute('data-en') || ft.textContent);
+
+          if (brandName) brandName.textContent = isAr ? (brandName.getAttribute('data-ar') || brandName.textContent) : (brandName.getAttribute('data-en') || brandName.textContent);
+        }
+
+        flagEn.addEventListener('click', ()=> applyLang('en'));
+        flagAr.addEventListener('click', ()=> applyLang('ar'));
+
+        darkBtn.addEventListener('click', ()=>{
+          const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+          const next = cur === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-bs-theme', next);
+          if (next === 'dark') document.body.classList.add('force-dark'); else document.body.classList.remove('force-dark');
+          localStorage.setItem('theme', next);
+        });
+
+        (function applySavedTheme(){
+          const t = localStorage.getItem('theme') || document.documentElement.getAttribute('data-bs-theme') || 'light';
+          document.documentElement.setAttribute('data-bs-theme', t);
+          if (t === 'dark') document.body.classList.add('force-dark');
+        })();
+
+        applyLang(lang);
+      })();
+    </script>
+  </body>
+</html>

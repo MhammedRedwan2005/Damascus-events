@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عن الدليل | دليل فعاليات دمشق</title>
+
+  <!-- Cairo Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap RTL & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+    .team-img { width:72px;height:72px;object-fit:cover;border-radius:8px;border:1px solid #e9ecef; }
+    .role { font-size:.95rem; color:#6c757d; }
+    .policy-item { margin-bottom:.6rem; }
+    .card-plain { background:transparent;border:none;padding:0; }
+    .section-title { font-weight:700; margin-bottom:.75rem; }
+    #backToTop { position:fixed; right:18px; bottom:18px; display:none; z-index:1200; }
+    /* small dark adjustments */
+    body.force-dark { background:#071022; color:#e6eef8; }
+    body.force-dark .card, body.force-dark .bg-body { background:transparent; }
+  </style>
+</head>
+<body class="bg-body-tertiary">
+
+  <!-- NAVBAR (consistent with other pages) -->
+  <nav class="navbar navbar-expand-lg bg-body border-bottom shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg" alt="logo" width="36" height="36" style="object-fit:cover;border-radius:6px;">
+        <span class="fw-bold" id="brandText" data-ar="فعاليات دمشق" data-en="Damascus Events">فعاليات دمشق</span>
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="navMenu" class="collapse navbar-collapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" data-i18n="home" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" data-i18n="events" href="events.html">الفعاليات</a></li>
+          <li class="nav-item"><a class="nav-link" data-i18n="details" href="event.html">تفاصيل الفعالية</a></li>
+          <li class="nav-item"><a class="nav-link active" data-i18n="about" href="about.html">عن الدليل</a></li>
+          <li class="nav-item"><a class="nav-link" data-i18n="contact" href="contact.html">اتصل بنا</a></li>
+        </ul>
+
+        <!-- visible flags (EN + AR) -->
+        <div class="d-flex align-items-center gap-2 me-2">
+          <button id="flagEn" class="btn btn-sm p-1" title="English" aria-label="English">
+            <img src="https://flagcdn.com/w20/gb.png" alt="EN" style="width:28px;height:18px;">
+          </button>
+          <button id="flagAr" class="btn btn-sm p-1" title="العربية" aria-label="العربية">
+            <img src="https://flagcdn.com/w20/sy.png" alt="AR" style="width:28px;height:18px;" onerror="this.src='https://via.placeholder.com/20x14.png?text=SY'">
+          </button>
+        </div>
+
+        <!-- dark mode -->
+        <button id="darkToggle" class="btn btn-outline-primary" title="الوضع الداكن" aria-label="الوضع الداكن">
+          <i class="bi bi-moon-fill"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="container py-5">
+    <!-- Intro -->
+    <header class="mb-4 text-center">
+      <h1 id="pageTitle" class="fw-bold" data-ar="نبذة عن الدليل" data-en="About the Guide">نبذة عن الدليل</h1>
+      <p id="pageIntro" class="text-muted" data-ar="دليل فعاليات دمشق منصة رقمية تهدف لتسهيل وصول الجمهور إلى أحدث الأحداث والفعاليات في العاصمة." data-en="The Damascus Events Guide is a digital platform aiming to make it easy for the public to discover the latest events and activities in the capital.">دليل فعاليات دمشق منصة رقمية تهدف لتسهيل وصول الجمهور إلى أحدث الأحداث والفعاليات في العاصمة.</p>
+    </header>
+
+    <!-- الهدف والرؤية والرسالة -->
+    <section class="mb-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="card p-3 h-100">
+            <h4 class="section-title" data-ar="الهدف" data-en="Goal">الهدف</h4>
+            <p data-ar="تسهيل الوصول إلى معلومات الفعاليات بدقة وموثوقية، ودعم المبادرات الثقافية والمحلية." data-en="To facilitate access to accurate and reliable event information and to support cultural and local initiatives.">
+              تسهيل الوصول إلى معلومات الفعاليات بدقة وموثوقية، ودعم المبادرات الثقافية والمحلية.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card p-3 h-100">
+            <h4 class="section-title" data-ar="الرؤية" data-en="Vision">الرؤية</h4>
+            <p data-ar="أن نصبح المرجع الأول للفعاليات في دمشق، ونساهم بزيادة التفاعل المجتمعي مع الفعاليات المحلية." data-en="To become the leading reference for events in Damascus and to increase community engagement with local events.">
+              أن نصبح المرجع الأول للفعاليات في دمشق، ونساهم بزيادة التفاعل المجتمعي مع الفعاليات المحلية.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card p-3 h-100">
+            <h4 class="section-title" data-ar="الرسالة" data-en="Mission">الرسالة</h4>
+            <p data-ar="نشر تفاصيل الفعاليات بجودة عالية، وتمكين المنظمين من الوصول لجمهور مهتم ومشارك." data-en="To publish high-quality event details and enable organizers to reach an interested and engaged audience.">
+              نشر تفاصيل الفعاليات بجودة عالية، وتمكين المنظمين من الوصول لجمهور مهتم ومشارك.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- فريق العمل -->
+    <section class="mb-5">
+      <h3 class="section-title" data-ar="فريق العمل" data-en="Our team">فريق العمل</h3>
+
+      <div class="row g-3">
+        <!-- Member 1 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card p-3 h-100 text-center">
+            <h5 class="mb-0" data-ar="رهف" data-en="Rahaf">رهف</h5>
+            <div class="role" data-ar="مديرة المشروع" data-en="Project Manager">مديرة المشروع</div>
+          </div>
+        </div>
+
+        <!-- Member 2 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card p-3 h-100 text-center">
+            <h5 class="mb-0" data-ar="محمد" data-en="Mohammad">محمد</h5>
+            <div class="role" data-ar="مطور الواجهة" data-en="Front-end Developer">مطور الواجهة</div>
+          </div>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card p-3 h-100 text-center">
+            <h5 class="mb-0" data-ar="رواد" data-en="Rawad">رواد</h5>
+            <div class="role" data-ar="مصمم واجهة وتجربة المستخدم" data-en="UI/UX Designer">مصمم واجهة وتجربة المستخدم</div>
+          </div>
+        </div>
+
+        <!-- Member 4 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card p-3 h-100 text-center">
+            <h5 class="mb-0" data-ar="رغد" data-en="Raghad">رغد</h5>
+            <div class="role" data-ar="منسقة المحتوى والشراكات" data-en="Content & Partnerships Coordinator">منسقة المحتوى والشراكات</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Member 5 -->
+       <div class="col-sm-6 col-md-3">
+         <div class="card p-3 h-100 text-center">
+          <h5 class="mb-0" data-ar="أماني" data-en="Amani">أماني</h5>
+          <div class="role" data-ar="مسؤولة الإعلام الرقمي" data-en="Digital Media Specialist">مسؤولة الإعلام الرقمي</div>
+        </div>
+      </div>
+
+
+      <!-- small note about tasks -->
+      <div class="mt-3">
+        <p class="small text-muted" data-ar="تقسيم المهام: إدارة المشروع، التطوير التقني، التصميم وتجربة المستخدم، تنسيق المحتوى والشراكات." data-en="Task division: project management, technical development, design & UX, content coordination & partnerships.">
+          تقسيم المهام: إدارة المشروع، التطوير التقني، التصميم وتجربة المستخدم، تنسيق المحتوى والشراكات.
+        </p>
+      </div>
+    </section>
+
+    <!-- سياسات التقديم والنشر -->
+    <section class="mb-5">
+      <h3 class="section-title" data-ar="سياسات تقديم فعالية ومعايير النشر" data-en="Event submission & publishing policies">سياسات تقديم فعالية ومعايير النشر</h3>
+
+      <div class="card p-3">
+        <h5 data-ar="كيف تقدم فعالية؟" data-en="How to submit an event?">كيف تقدم فعالية؟</h5>
+        <ol class="mt-2">
+          <li class="policy-item" data-ar="ارسل عنوان الفعالية، وصف مختصر، تاريخ/مواعيد، المكان، جهة التنظيم، وصور (2 على الأقل)." data-en="Send the event title, short description, date/time, venue, organizer, and at least 2 images.">ارسل عنوان الفعالية، وصف مختصر، تاريخ/مواعيد، المكان، جهة التنظيم، وصور (2 على الأقل).</li>
+          <li class="policy-item" data-ar="استخدم بريد إلكتروني صالح للتواصل ووقت الاستجابة المتوقع." data-en="Provide a valid contact email and expected response time.">استخدم بريد إلكتروني صالح للتواصل ووقت الاستجابة المتوقع.</li>
+          <li class="policy-item" data-ar="نراجع المواد خلال 3–5 أيام عمل، ونحتفظ بحق تعديل النص لأغراض التحرير." data-en="We review submissions within 3–5 business days and reserve the right to edit text for clarity.">نراجع المواد خلال 3–5 أيام عمل، ونحتفظ بحق تعديل النص لأغراض التحرير.</li>
+        </ol>
+
+        <h5 class="mt-3" data-ar="معايير النشر المختصرة" data-en="Publishing criteria (short)">معايير النشر المختصرة</h5>
+        <ul class="mt-2">
+          <li class="policy-item" data-ar="المحتوى يجب أن يكون قانونياً وغير مخالف للأخلاق العامة." data-en="Content must be legal and not violate public decency.">المحتوى يجب أن يكون قانونياً وغير مخالف للأخلاق العامة.</li>
+          <li class="policy-item" data-ar="نجري تحققًا أساسيًا من صحة التواريخ والموقع." data-en="We perform basic verification of dates and venue.">نجري تحققًا أساسيًا من صحة التواريخ والموقع.</li>
+          <li class="policy-item" data-ar="نفضل الصور عالية الجودة والمعلومات الواضحة للزوار." data-en="High-quality images and clear visitor information are preferred.">نفضل الصور عالية الجودة والمعلومات الواضحة للزوار.</li>
+          <li class="policy-item" data-ar="لا نعرض محتوى ترويجي مخالف لسياسات المنصة أو يسوّق منتجات محظورة." data-en="We do not display promotional content that violates platform policies or markets prohibited products.">لا نعرض محتوى ترويجي مخالف لسياسات المنصة أو يسوّق منتجات محظورة.</li>
+        </ul>
+
+        <div class="mt-3">
+          <a href="contact.html" class="btn btn-outline-primary" data-ar="قدّم فعالية" data-en="Submit an event">قدّم فعالية</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-body border-top py-3 mt-4">
+    <div class="container text-center small text-muted" id="footerText" data-ar="© 2025 دليل فعاليات دمشق" data-en="© 2025 Damascus Events Guide">© 2025 دليل فعاليات دمشق</div>
+  </footer>
+
+  <!-- back to top -->
+  <button id="backToTop" class="btn btn-primary rounded-circle p-2" title="العودة للأعلى" aria-label="Back to top">
+    <i class="bi bi-arrow-up-short" style="font-size:1.6rem;color:white;"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // language & theme handling (consistent with other pages)
+    let lang = localStorage.getItem('lang') || 'ar';
+    const flagEn = document.getElementById('flagEn');
+    const flagAr = document.getElementById('flagAr');
+    const darkToggle = document.getElementById('darkToggle');
+    const backBtn = document.getElementById('backToTop');
+
+    // translations for navbar keys
+    const navTranslations = {
+      ar: { home:'الرئيسية', events:'الفعاليات', details:'تفاصيل الفعالية', about:'عن الدليل', contact:'اتصل بنا', footer:'© 2025 دليل فعاليات دمشق – جميع الحقوق محفوظة' },
+      en: { home:'Home', events:'Events', details:'Event details', about:'About the guide', contact:'Contact', footer:'© 2025 Damascus Events Guide – All rights reserved' }
+    };
+
+    function applyLang(l){
+      lang = l;
+      localStorage.setItem('lang', lang);
+      const isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+
+      // navbar (elements have data-i18n)
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const key = el.getAttribute('data-i18n');
+        if (navTranslations[lang] && navTranslations[lang][key]) el.textContent = navTranslations[lang][key];
+      });
+
+      // translate elements with data-en/data-ar attributes
+      document.querySelectorAll('[data-en]').forEach(el=>{
+        const en = el.getAttribute('data-en') || '';
+        const ar = el.getAttribute('data-ar') || '';
+        el.textContent = isAr ? (ar || el.textContent) : (en || el.textContent);
+      });
+
+      // footer specific
+      const ft = document.getElementById('footerText');
+      if (ft) ft.textContent = isAr ? (ft.getAttribute('data-ar') || ft.textContent) : (ft.getAttribute('data-en') || ft.textContent);
+    }
+
+    // flags click
+    flagEn.addEventListener('click', ()=> applyLang('en'));
+    flagAr.addEventListener('click', ()=> applyLang('ar'));
+
+    // dark toggle
+    darkToggle.addEventListener('click', ()=>{
+      const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+      const next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      if (next === 'dark') document.body.classList.add('force-dark'); else document.body.classList.remove('force-dark');
+      localStorage.setItem('theme', next);
+    });
+    (function applySavedTheme(){
+      const t = localStorage.getItem('theme') || document.documentElement.getAttribute('data-bs-theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', t);
+      if (t === 'dark') document.body.classList.add('force-dark'); else document.body.classList.remove('force-dark');
+    })();
+
+    // back to top show/hide
+    window.addEventListener('scroll', ()=> { backBtn.style.display = window.scrollY > 300 ? 'block' : 'none'; });
+    backBtn.addEventListener('click', ()=> window.scrollTo({ top:0, behavior:'smooth' }));
+
+    // init language
+    (function init(){
+      lang = localStorage.getItem('lang') || lang;
+      applyLang(lang);
+    })();
+  </script>
+</body>
+</html>
